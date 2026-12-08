@@ -4,83 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#121212">
-
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Гитара Тюнер">
-
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <title>Хроматический тюнер PWA</title>
-
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/png" href="icon-192.png">
-  <link rel="apple-touch-icon" href="icon-192.png">
-
-  <link rel="stylesheet" href="style.css">
-</head>
+  <script type="module" crossorigin src="./assets/index-TCFfyeR_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CCdpT5TQ.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
 <body>
-  <div class="app-container">
-    
-
-    <header class="app-header">
-      <h1 class="app-title">Guitar Tuner</h1>
-      <nav class="mode-switcher" aria-label="Выбор режима">
-        <button class="mode-btn active" data-mode="tuner">Тюнер</button>
-        <button class="mode-btn" data-mode="trainer" disabled title="Будет добавлено на Этапе 2">
-          Тренажер <span class="badge">Этап 2</span>
-        </button>
-      </nav>
-    </header>
-
-
-    <main class="tuner-main" id="tuner-screen">
-      
-      <section class="note-section" aria-live="polite">
-        <div class="note-wrapper">
-          <span id="note-name" class="note-name">--</span>
-          <span id="note-octave" class="note-octave"></span>
-        </div>
-        <div class="metrics-row">
-          <span id="freq-display" class="metric">0.0 Гц</span>
-          <span class="metric-divider">•</span>
-          <span id="cents-display" class="metric">0 центов</span>
-        </div>
-      </section>
-
-      <section class="meter-section">
-        <div class="meter-labels">
-          <span>Ниже (♭)</span>
-          <span class="center-label">Точно</span>
-          <span>Выше (♯)</span>
-        </div>
-
-        <div class="meter-track">
-          <div class="meter-target-zone"></div>
-          <div class="meter-center-line"></div>
-          <div id="meter-needle" class="meter-needle"></div>
-        </div>
-
-        <div class="meter-scale-numbers">
-          <span>-50</span>
-          <span>-25</span>
-          <span>0</span>
-          <span>+25</span>
-          <span>+50</span>
-        </div>
-      </section>
-
-      <p id="status-text" class="status-text">Нажмите кнопку ниже, чтобы включить микрофон</p>
-    </main>
-
-    <footer class="app-footer">
-      <button id="toggle-mic-btn" class="mic-btn" type="button">
-        <span class="mic-icon" aria-hidden="true">🎙️</span>
-        <span id="toggle-mic-label">Включить тюнер</span>
-      </button>
-    </footer>
-
-  </div>
-
-
-  <script type="module" src="app.js"></script>
+  <div id="app"></div>
 </body>
 </html>
